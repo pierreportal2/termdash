@@ -1,0 +1,3 @@
+# Core dependencies pinned once functionality lands.
+requests
+rich
